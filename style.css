@@ -1,0 +1,4 @@
+@import "tailwindcss";
+.sideMenu{
+    transform: translateX(-100%);
+}
